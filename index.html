@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA APOD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>NASA APOD</h1>
+        <p>Imagen Astronómica del Día</p>
+    </header>
+
+    <section class="controles">
+
+        <div class="bloque">
+            <h2>Foto del día</h2>
+            <button id="btnHoy">Mostrar</button>
+        </div>
+
+        <div class="bloque">
+            <h2>Buscar por fecha</h2>
+            <input type="date" id="fecha">
+            <button id="btnFecha">Buscar</button>
+        </div>
+
+        <div class="bloque">
+            <h2>Fotos aleatorias</h2>
+            <input type="number" id="cantidad" min="1" max="10" placeholder="Cantidad">
+            <button id="btnRandom">Mostrar</button>
+        </div>
+
+    </section>
+
+    <main id="resultado"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
